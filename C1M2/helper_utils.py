@@ -76,6 +76,7 @@ def display_image(image, label, title, num_ticks=6, show_values=True):
                 plt.text(x, y, text_to_display, 
                          ha="center", va="center", color=text_color, fontsize=6)
 
+
     # Add a grid to the plot.
     plt.grid(True, color='red', alpha=0.3, zorder=2)
     # Set the x-axis ticks.
