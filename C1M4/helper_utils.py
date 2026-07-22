@@ -354,6 +354,8 @@ def visualise_predictions(model, data_loader, device, grid):
         # Turn off the axis
         ax.axis('off')
 
+
+
     # Adjust subplot parameters for a tight layout
     plt.tight_layout(rect=[0, 0.03, 1, 0.95])
     # Show the final plot
